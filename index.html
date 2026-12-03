@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sen — Street Kitchen · Wok-fired Thai noodles</title>
+  <meta name="description" content="Sen is a Thai street kitchen. Rice noodles tossed in a roaring wok with tamarind, tiger shrimp, roasted peanuts and fresh lime.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body id="top">
+  <header class="nav" data-theme="light">
+    <a class="brand" href="#top" aria-label="Sen street kitchen, back to top">
+      <span class="brand__word">SEN</span>
+      <span class="brand__tag">street kitchen</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#top" class="is-current">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Story</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <p class="nav__title" aria-hidden="true">The Ingredient Ballet</p>
+
+    <div class="nav__actions">
+      <a class="pill" href="#visit">
+        Book now
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+      </a>
+      <a class="square" href="#menu" aria-label="Search the menu">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+      </a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer" hidden>
+    <nav aria-label="Site">
+      <a href="#top">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Story</a>
+      <a href="#visit">Reserve</a>
+    </nav>
+    <p class="drawer__meta">27 Lantern Lane · Tue–Sun · 17:00–23:30</p>
+  </div>
+
+  <main>
+    <!-- Scroll-driven story: a sticky stage scrubbed by a tall track -->
+    <section class="track" id="story" aria-label="The ingredient ballet">
+      <div class="stage">
+        <div class="stage__bg"></div>
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="grain" aria-hidden="true"></div>
+
+        <aside class="rail" aria-hidden="true">
+          <span class="rail__num">01</span>
+          <span class="rail__line"></span>
+          <span class="rail__label">Section <b>01</b></span>
+        </aside>
+
+        <ol class="dots" aria-hidden="true">
+          <li class="is-on"></li><li></li><li></li>
+        </ol>
+
+        <div class="progress" aria-hidden="true"><span></span><i></i><i></i></div>
+
+        <article class="panel panel--hero is-active">
+          <p class="eyebrow"><span class="reveal"><span>The toss</span></span></p>
+          <h1 class="headline">
+            <span class="reveal"><span>Love at</span></span>
+            <span class="reveal"><span>first</span></span>
+            <span class="reveal"><span>bite.</span></span>
+          </h1>
+          <p class="lede"><span class="reveal"><span>Rice noodles thrown through a roaring wok.</span></span><span class="reveal"><span>Finished with a squeeze of lime.</span></span></p>
+          <a class="cta cta--solid" href="#menu"><span>Explore the menu</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5"/></svg></a>
+        </article>
+
+        <article class="panel panel--ballet">
+          <p class="eyebrow"><span class="reveal"><span>02 · Mise en place</span></span></p>
+          <h2 class="headline headline--md">
+            <span class="reveal"><span>A little bit of</span></span>
+            <span class="reveal"><span>everything.</span></span>
+          </h2>
+        </article>
+
+        <div class="callouts" aria-hidden="true">
+          <svg class="callouts__lines"></svg>
+        </div>
+        <ul class="sr-only" aria-label="What goes into the wok">
+          <li>Rice noodles</li><li>Tiger shrimp</li><li>Wok egg</li><li>Bean sprouts</li>
+          <li>Garlic chives</li><li>Roasted peanuts</li><li>Bird-eye chilli</li><li>Fresh lime</li>
+        </ul>
+
+        <article class="panel panel--plate">
+          <p class="eyebrow eyebrow--stack"><span class="reveal"><span>03</span></span><span class="reveal"><span>The masterpiece</span></span></p>
+          <h2 class="headline headline--wide"><span class="reveal"><span>Your table is waiting.</span></span></h2>
+          <a class="cta cta--ghost" href="#visit"><span>Reserve a table</span></a>
+        </article>
+
+        <p class="scroll-hint" aria-hidden="true">Scroll</p>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <header class="menu__head">
+        <p class="eyebrow">From the wok tonight</p>
+        <h2 id="menu-title" class="menu__title">Three plates we'd <em>fight</em> you for.</h2>
+      </header>
+      <ol class="menu__list">
+        <li>
+          <span class="menu__no">01</span>
+          <div>
+            <h3>Phad Sen Goong</h3>
+            <p>Thin rice noodles, tiger shrimp, tamarind, palm sugar, crushed peanut, lime.</p>
+          </div>
+          <span class="menu__price">18</span>
+        </li>
+        <li>
+          <span class="menu__no">02</span>
+          <div>
+            <h3>Phad See Ew Neua</h3>
+            <p>Wide noodles charred in dark soy, flank steak, Chinese broccoli, wok egg.</p>
+          </div>
+          <span class="menu__price">19</span>
+        </li>
+        <li>
+          <span class="menu__no">03</span>
+          <div>
+            <h3>Kua Gai</h3>
+            <p>Smoky chicken and noodles fried crisp on the wok's edge, lettuce, sriracha.</p>
+          </div>
+          <span class="menu__price">17</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title" class="visit__title">Pull up a stool.</h2>
+      <dl class="visit__grid">
+        <div><dt>Find us</dt><dd>27 Lantern Lane<br>Old Market Quarter</dd></div>
+        <div><dt>Hours</dt><dd>Tue–Sun · 17:00–23:30<br>Kitchen closes 23:00</dd></div>
+        <div><dt>Book</dt><dd><a href="mailto:table@sen.kitchen">table@sen.kitchen</a><br>Walk-ins always welcome</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="brand__word">SEN</span>
+    <span>© 2026 Sen Street Kitchen</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
